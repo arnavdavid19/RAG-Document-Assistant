@@ -29,7 +29,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity as sklearn_cosine
 
 # Point directly to /content so manually uploaded files in Colab sidebar work out-of-the-box
-BASE_DIR = Path("/content")
+BASE_DIR = Path.cwd()
 MODELS_DIR = BASE_DIR
 CLEAN_DATA_DIR = BASE_DIR
 ARTIFACTS_DIR = BASE_DIR / "artifacts"

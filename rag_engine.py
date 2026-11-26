@@ -9,7 +9,7 @@ Original file is located at
 
 """Core RAG Retrieval, ML Reranking, and Grounded Answer Generation Engine (Colab Ready)."""
 
-from __future__ import annotations
+"""from __future__ import annotations"""
 
 import json
 import math

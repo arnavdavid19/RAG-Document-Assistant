@@ -18,7 +18,7 @@ print("\n".join(rag_path.read_text(encoding="utf-8").splitlines()[:5]))
 
 """Deployment server (REST API + Interactive Web UI) for Project 8: RAG Document Assistant."""
 
-from __future__ import annotations
+"""from __future__ import annotations"""
 
 import base64
 import json
